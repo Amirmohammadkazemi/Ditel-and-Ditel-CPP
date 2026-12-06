@@ -117,7 +117,7 @@ void GradeBook::getGradesValue()
 }
 
 /* show grades value */
-void GradeBook::displayGradesVlaue()
+void GradeBook::displayGradesValue()
 {
 	cout << "\n===============" << endl;
 	cout << "Grades value of class:" << endl;

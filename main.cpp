@@ -18,7 +18,7 @@ int main() {
 	
 	GradeBook1.displayMessage();
 	GradeBook1.getGradesValue();
-	//GradeBook1.displayGradesVlaue();
+	//GradeBook1.displayGradesValue();
 
 	vector<double> grades = GradeBook1.grades;
 	Analysis gb1Analysis;

@@ -20,7 +20,7 @@ public:
     void inputGrades();			  /* get arbitrary number of grades from user */
     void displayGradesReport();	  /* display report of grades */
     void getGradesValue();		  /* get grades value. Not level */
-    void displayGradesVlaue();
+    void displayGradesValue();
     vector<double> grades; /* save grades in vector */
 
 private:
